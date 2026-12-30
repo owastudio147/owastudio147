@@ -1,0 +1,34 @@
+name: cozy room
+on:
+  schedule:            # UTC; Vietnam is UTC+7
+    - cron: "3 22 * * *"   # 05:03 sunny banner
+    - cron: "3 9 * * *"    # 16:03 sunset banner
+    - cron: "3 12 * * *"   # 19:03 night banner
+    - cron: "3 17 * * *"   # 00:03 date change (holidays)
+  issues:
+    types: [opened]
+  workflow_dispatch:
+  push:
+    paths: ["scripts/**"]
+permissions:
+  contents: write
+  issues: write
+concurrency:
+  group: cozy-room
+jobs:
+  tidy:
+    if: github.event_name != 'issues' || github.event.issue.title == 'feed'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - run: python3 scripts/cozy.py
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md assets
+          git diff --cached --quiet && exit 0
+          git commit -m "cozy room: update"
+          git pull --rebase
+          git push
