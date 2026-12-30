@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header-v2.gif" width="840" alt="OWA Studio 147 - a cozy pixel room where cats cause trouble">
+  <img src="assets/header-ny.gif" width="840" alt="OWA Studio 147 - a cozy pixel room where cats cause trouble">
 </p>
 
 <p align="center">
@@ -39,6 +39,27 @@
   <a href="https://www.youtube.com/@owastudio14798"><img src="assets/btn-yt-v2.gif" width="180" alt="YouTube"></a>
   <a href="mailto:onewayanotherteam@gmail.com"><img src="assets/btn-mail-v2.gif" width="180" alt="Email"></a>
 </p>
+
+<div align="center">
+<details>
+<summary><picture><img src="assets/nope-1.gif" height="68" alt="DO NOT CLICK"></picture></summary>
+<br>
+<img src="assets/troll-1.gif" width="600" alt="A black cat staring at you: i said do not click">
+<br><br>
+<details>
+<summary><picture><img src="assets/nope-2.gif" height="68" alt="seriously, stop"></picture></summary>
+<br>
+<img src="assets/troll-2.gif" width="600" alt="A grey cat walks up and bonks your screen">
+<br><br>
+<details>
+<summary><picture><img src="assets/nope-3.gif" height="68" alt="last warning"></picture></summary>
+<br>
+<img src="assets/troll-3.gif" width="600" alt="A secret cat party: you win, happy 2027">
+<br><br>
+</details>
+</details>
+</details>
+</div>
 
 <p align="center">
   <img src="assets/footer-v2.gif" width="840" alt="A shelf full of cats"><br>
