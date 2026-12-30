@@ -40,6 +40,14 @@
   <a href="mailto:onewayanotherteam@gmail.com"><img src="assets/btn-mail-v2.gif" width="180" alt="Email"></a>
 </p>
 
+<p align="center"><img src="assets/cat-graph.svg" width="840" alt="A pixel cat eating the contribution graph"></p>
+
+<p align="center">
+<img src="assets/fishbowl.svg" width="560" alt="Feed the cat: the fish counter">
+<br>
+<a href="https://github.com/owastudio147/owastudio147/issues/new?title=feed&body=Press%20Create%20to%20feed%20the%20cat.%20Please%20keep%20the%20title%20as%20it%20is."><img src="assets/btn-feed.gif" width="180" alt="Feed the cat (opens a new issue)"></a>
+</p>
+
 <div align="center">
 <details>
 <summary><picture><img src="assets/nope-1.gif" height="68" alt="DO NOT CLICK"></picture></summary>
