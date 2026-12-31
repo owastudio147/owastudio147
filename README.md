@@ -10,6 +10,16 @@
 
 <p align="center"><img src="assets/divider-v2.gif" width="840" alt=""></p>
 
+<p align="center"><img src="assets/sec-new-v2.gif" height="68" alt="Fresh open source"></p>
+
+<p align="center">
+  <a href="https://github.com/owastudio147/sunflower-desk"><img src="assets/app-sunflower-v2.gif" width="840" alt="Sunflower Desk - a focus timer with a living plant. Open source, Rust, offline, v0.1.0"></a><br>
+  <sub>the plant grows while you work and naps when you pause.
+  <a href="https://github.com/owastudio147/sunflower-desk/releases">download v0.1.0</a> &#183; <a href="https://github.com/owastudio147/sunflower-desk">source code</a></sub>
+</p>
+
+<p align="center"><img src="assets/divider-v2.gif" width="840" alt=""></p>
+
 <p align="center"><img src="assets/sec-apps-v2.gif" height="68" alt="My small worlds"></p>
 
 <p align="center">
