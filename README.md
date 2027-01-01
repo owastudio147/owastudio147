@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header-ny-day.gif" width="840" alt="OWA Studio 147 - a cozy pixel room where cats cause trouble">
+  <img src="assets/header-ny.gif" width="840" alt="OWA Studio 147 - a cozy pixel room where cats cause trouble">
 </p>
 
 <p align="center">
